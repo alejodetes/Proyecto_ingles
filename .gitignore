@@ -1,0 +1,19 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (si lo usas en el futuro)
+node_modules/
+npm-debug.log
+
+# Dependencias
+package-lock.json
+yarn.lock

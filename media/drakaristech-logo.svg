@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DrakarisTech dragon D">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#111" />
+      <stop offset="100%" stop-color="#0c1a14" />
+    </radialGradient>
+    <linearGradient id="dragon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfe4e8" />
+      <stop offset="100%" stop-color="#a9b0b4" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="32" fill="url(#bg)" stroke="#0e3728" stroke-width="4" />
+  <path
+    d="M52 32c-12 10-18 23-18 38s6 28 18 38 26 12 46 12h6c3.314 0 6-2.686 6-6V92c0-3.314-2.686-6-6-6h-8c-11 0-18-4-21-9 8-1 14-4 18-8 6-6 10-13 10-22 0-3.314-2.686-6-6-6H92c-9 0-16-1.667-22-5-10-4-15-3-18 2Z"
+    fill="url(#dragon)"
+  />
+  <path
+    d="M72 40c2 4 3 7 3 12s-1 7-3 12c-2 4-5 7-9 9 3 4 7 7 12 9s12 3 20 3h6"
+    fill="none"
+    stroke="#0c1a14"
+    stroke-width="4"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+  <path d="M78 36c-5 8-12 12-20 12" fill="none" stroke="#0c1a14" stroke-width="4" stroke-linecap="round" opacity="0.35" />
+  <circle cx="82" cy="34" r="6" fill="#f6f1ed" />
+  <path d="M62 32c0 5-7 9-7 16s7 11 7 16" fill="none" stroke="#f6f1ed" stroke-width="4" stroke-linecap="round" opacity="0.8" />
+  <text x="64" y="110" fill="#d5d9dc" font-family="'Space Grotesk', sans-serif" font-size="20" text-anchor="middle" letter-spacing="0.2em">DRAKARIS</text>
+</svg>
